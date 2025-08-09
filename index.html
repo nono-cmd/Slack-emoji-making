@@ -1,0 +1,44 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1" />
+<title>Emoji Maker</title>
+<link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <div class="container">
+    <h1>Emoji Maker</h1>
+
+    <label for="emojiText">Enter Emoji Text:</label>
+    <input type="text" id="emojiText" maxlength="10" placeholder="Type your emoji text here" value="😊" />
+
+    <label for="motionSelect">Select Animation:</label>
+    <select id="motionSelect">
+      <option value="zoomIn">Zoom In</option>
+      <option value="zoomOut">Zoom Out</option>
+      <option value="swingLR">Swing Left-Right</option>
+      <option value="falling">Falling Leaves</option>
+      <option value="swayVertical">Sway Vertical</option>
+      <option value="splitFade">Split & Fade Out</option>
+      <option value="rotate">Rotate (centered)</option>
+    </select>
+
+    <label for="speedRange">Speed Level:</label>
+    <input type="range" id="speedRange" min="1" max="5" step="1" value="3" />
+    <span id="speedValue">3</span>
+
+    <div id="colorPalette">
+      <!-- Palette colors inserted by JS -->
+    </div>
+
+    <button id="toggleAnimBtn" class="orangeBtn">Pause Animation</button>
+
+    <canvas id="canvas" width="128" height="128" aria-label="Emoji preview"></canvas>
+
+    <button id="downloadBtn">Download Image</button>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>

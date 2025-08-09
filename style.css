@@ -1,0 +1,130 @@
+body {
+  font-family: "Segoe UI", Tahoma, Geneva, Verdana, sans-serif;
+  background-color: #fafafa;
+  margin: 0; padding: 40px 20px;
+  color: #000;
+  display: flex;
+  justify-content: center;
+}
+
+.container {
+  width: 480px;
+  background: #fff;
+  padding: 30px 40px;
+  box-shadow: 0 0 20px rgba(0,0,0,0.12);
+  border-radius: 10px;
+  text-align: center;
+}
+
+h1 {
+  font-family: 'Yu Gothic', 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+  font-weight: normal;
+  font-size: 2.4rem;
+  margin-bottom: 1.2em;
+  color: #000;
+}
+
+label {
+  display: block;
+  margin-top: 18px;
+  font-weight: 600;
+  text-align: left;
+  margin-bottom: 8px;
+  font-size: 1.1rem;
+}
+
+input[type="text"],
+select,
+input[type="range"],
+button {
+  width: 100%;
+  padding: 10px 12px;
+  margin-bottom: 14px;
+  box-sizing: border-box;
+  font-size: 1.1rem;
+  border-radius: 6px;
+  border: 1.8px solid #ccc;
+  transition: border-color 0.3s ease;
+}
+
+input[type="range"] {
+  -webkit-appearance: none;
+  height: 7px;
+  background: #ddd;
+  border-radius: 4px;
+  cursor: pointer;
+}
+
+input[type="range"]::-webkit-slider-thumb {
+  -webkit-appearance: none;
+  appearance: none;
+  width: 22px;
+  height: 22px;
+  background: #037Ef3;
+  cursor: pointer;
+  border-radius: 50%;
+  border: none;
+  margin-top: -8px;
+}
+
+#speedValue {
+  font-weight: bold;
+  display: inline-block;
+  margin-left: 10px;
+  font-size: 1.25rem;
+}
+
+#colorPalette {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: space-between;
+  margin-bottom: 18px;
+}
+
+.colorSquare {
+  width: 36px;
+  height: 36px;
+  border-radius: 6px;
+  margin-bottom: 10px;
+  cursor: pointer;
+  border: 2.5px solid transparent;
+  box-sizing: border-box;
+  transition: border-color 0.3s ease;
+}
+
+.colorSquare.selected {
+  border-color: #F48924; /* Orange selection border */
+}
+
+canvas#canvas {
+  margin: 22px auto 28px auto;
+  display: block;
+  border: 2px solid #ccc;
+  border-radius: 14px;
+  background: #fff;
+}
+
+button {
+  font-weight: 600;
+  border: none;
+  cursor: pointer;
+  transition: background-color 0.3s ease;
+  font-size: 1.2rem;
+  padding: 12px 0;
+  border-radius: 7px;
+}
+
+button:hover {
+  filter: brightness(0.9);
+}
+
+.orangeBtn {
+  background-color: #F48924;
+  color: white;
+  margin-bottom: 12px;
+}
+
+#downloadBtn {
+  background-color: #037Ef3;
+  color: white;
+}
